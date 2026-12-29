@@ -1,0 +1,17 @@
+{
+  "name": "skinner",
+  "owner": {
+    "name": "challakevin07-ui"
+  },
+  "metadata": {
+    "description": "SKINNER: multi-agent attack modes for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "skinner",
+      "source": "./",
+      "description": "Four escalating attack modes for Claude Code: rattle, swarm, zerg, megaswarm.",
+      "version": "1.0.0"
+    }
+  ]
+}

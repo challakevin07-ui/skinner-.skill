@@ -1,0 +1,12 @@
+{
+  "name": "skinner",
+  "version": "1.0.0",
+  "homepage": "https://github.com/challakevin07-ui/skinner-.skill",
+  "repository": "https://github.com/challakevin07-ui/skinner-.skill",
+  "description": "Turn Claude Code into a monster. Four escalating attack modes: rattle (battle programmer), swarm (parallel specialists), zerg (cheap agent rush), megaswarm (swarm of swarms across cloud sessions).",
+  "author": {
+    "name": "challakevin07-ui"
+  },
+  "license": "MIT",
+  "keywords": ["claude-code", "plugin", "multi-agent", "swarm", "subagents", "parallel", "agents", "orchestration", "tdd", "zerg"]
+}
